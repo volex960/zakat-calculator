@@ -20,13 +20,16 @@ button.sec{background:#e3ede8;color:var(--g)}
 .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #dbe6e1;font-size:.95rem}
 .note{font-size:.85rem;color:#5b6b64;margin-top:10px}
 .no{color:#a33}
+.ad-slot{display:none}.ad-slot.on{display:block;width:100%;max-width:100%;overflow:hidden;margin:14px auto;min-height:60px;text-align:center}
 </style></head><body>
 <header><h1>حاسبة الزكاة</h1><p>احسب زكاة مالك بسهولة، وكل البيانات تبقى على جهازك</p></header>
+<div class="ad-slot" data-slot="top"></div>
 <main>
 <div class="card"><h2>أسعار اليوم (أدخلها بنفسك)</h2>
 <label>سعر جرام الذهب عيار 24 (بعملتك)</label><input id="gp" type="number" inputmode="decimal" min="0" placeholder="مثال: سعر الجرام من محل الصاغة">
 <label>سعر جرام الفضة (اختياري، للنصاب بالفضة)</label><input id="sp" type="number" inputmode="decimal" min="0">
 <small>النصاب = 85 جرام ذهب عيار 24 (أو 595 جرام فضة). الأحوط للفقير أن يُحسب بالفضة، والمعتمد عند أكثرهم بالذهب.</small></div>
+<div class="ad-slot" data-slot="mid"></div>
 <div class="card"><h2>أموالك</h2>
 <label>نقد في اليد والبنك</label><input id="cash" type="number" inputmode="decimal" min="0">
 <label>ذهب (جرام عيار 24 أو ما يعادله)</label><input id="gold" type="number" inputmode="decimal" min="0">
@@ -38,8 +41,10 @@ button.sec{background:#e3ede8;color:var(--g)}
 <button id="go">احسب الزكاة</button>
 <button class="sec" id="clr">مسح</button>
 <div class="card" id="res" style="margin-top:14px"><h2>النتيجة</h2><div id="out"></div></div>
+<div class="ad-slot" data-slot="bottom"></div>
 <p class="note">هذه الأداة للمساعدة في الحساب فقط. بشرط مرور سنة هجرية كاملة على المال وبلوغه النصاب. للمسائل الخاصة اسأل أهل العلم.</p>
 </main>
+<script src="ads.config.js"></script><script src="ads.js"></script>
 <script>
 const $=id=>document.getElementById(id),ids=["gp","sp","cash","gold","silver","trade","owed","debt"];
 const n=id=>Math.max(0,parseFloat($(id).value)||0),f=x=>x.toLocaleString("ar-EG",{maximumFractionDigits:2});
