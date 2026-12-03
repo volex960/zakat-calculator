@@ -21,8 +21,8 @@ button.sec{background:#e3ede8;color:var(--g)}
 .note{font-size:.85rem;color:#5b6b64;margin-top:10px}
 .no{color:#a33}
 .ad-slot{display:none}.ad-slot.on{display:block;width:100%;max-width:100%;overflow:hidden;margin:14px auto;min-height:60px;text-align:center}
-</style></head><body>
-<header><h1>حاسبة الزكاة</h1><p>احسب زكاة مالك بسهولة، وكل البيانات تبقى على جهازك</p></header>
+footer{text-align:center;padding:16px 0 28px}footer a{color:#8892a8;font-size:.85rem;text-decoration:none}</style></head><body>
+<header><h1 data-cms="title">حاسبة الزكاة</h1><p data-cms="subtitle">احسب زكاة مالك بسهولة، وكل البيانات تبقى على جهازك</p></header>
 <div class="ad-slot" data-slot="top"></div>
 <main>
 <div class="card"><h2>أسعار اليوم (أدخلها بنفسك)</h2>
@@ -42,9 +42,11 @@ button.sec{background:#e3ede8;color:var(--g)}
 <button class="sec" id="clr">مسح</button>
 <div class="card" id="res" style="margin-top:14px"><h2>النتيجة</h2><div id="out"></div></div>
 <div class="ad-slot" data-slot="bottom"></div>
-<p class="note">هذه الأداة للمساعدة في الحساب فقط. بشرط مرور سنة هجرية كاملة على المال وبلوغه النصاب. للمسائل الخاصة اسأل أهل العلم.</p>
+<p class="note" data-cms="note">هذه الأداة للمساعدة في الحساب فقط. بشرط مرور سنة هجرية كاملة على المال وبلوغه النصاب. للمسائل الخاصة اسأل أهل العلم.</p>
 </main>
-<script src="ads.config.js"></script><script src="ads.js"></script>
+<footer><a href="admin.html">لوحة تحكم الموقع</a></footer>
+
+<script src="ads.config.js"></script><script src="ads.js"></script><script src="cms.js"></script>
 <script>
 const $=id=>document.getElementById(id),ids=["gp","sp","cash","gold","silver","trade","owed","debt"];
 const n=id=>Math.max(0,parseFloat($(id).value)||0),f=x=>x.toLocaleString("ar-EG",{maximumFractionDigits:2});
